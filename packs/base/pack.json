@@ -1,0 +1,8 @@
+{
+  "id": "base",
+  "name": "Adobe Foundations",
+  "version": "0.1.0",
+  "description": "Adobe-wide conventions for identity, secrets, and telemetry restraint.",
+  "alwaysOn": true,
+  "compat": { "node": ">=20" }
+}
