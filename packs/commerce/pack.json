@@ -1,0 +1,9 @@
+{
+  "id": "commerce",
+  "name": "Adobe Commerce",
+  "version": "0.1.0",
+  "description": "Extension, schema, and output-safety practices for Adobe Commerce.",
+  "trigger": "commerce",
+  "alwaysOn": false,
+  "compat": { "node": ">=20" }
+}

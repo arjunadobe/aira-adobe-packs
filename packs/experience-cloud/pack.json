@@ -1,0 +1,9 @@
+{
+  "id": "experience-cloud",
+  "name": "Adobe Experience Platform",
+  "version": "0.1.0",
+  "description": "XDM modeling, identity, Web SDK, and consent practices for Experience Platform.",
+  "trigger": "experience-cloud",
+  "alwaysOn": false,
+  "compat": { "node": ">=20" }
+}

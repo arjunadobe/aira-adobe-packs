@@ -1,0 +1,9 @@
+{
+  "id": "app-builder",
+  "name": "Adobe App Builder",
+  "version": "0.1.0",
+  "description": "Stateless runtime actions, secret handling, and API Mesh for App Builder.",
+  "trigger": "app-builder",
+  "alwaysOn": false,
+  "compat": { "node": ">=20" }
+}

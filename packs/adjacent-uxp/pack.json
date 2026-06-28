@@ -1,0 +1,9 @@
+{
+  "id": "adjacent-uxp",
+  "name": "Adobe UXP Plugins",
+  "version": "0.1.0",
+  "description": "Sandbox limits, manifest conventions, and Spectrum UI for UXP plugins.",
+  "trigger": "adjacent-uxp",
+  "alwaysOn": false,
+  "compat": { "node": ">=20" }
+}

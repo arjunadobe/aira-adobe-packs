@@ -1,0 +1,9 @@
+{
+  "id": "aem",
+  "name": "Adobe Experience Manager",
+  "version": "0.1.0",
+  "description": "Component authoring, Sling Models, and dispatcher caching for Experience Manager.",
+  "trigger": "aem",
+  "alwaysOn": false,
+  "compat": { "node": ">=20" }
+}
