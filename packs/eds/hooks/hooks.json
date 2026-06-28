@@ -1,0 +1,5 @@
+{ "hooks": [
+  { "event": "on-file-save", "match": "blocks/**/*.js", "run": "node hooks/block-structure.js \"$FILE\"", "description": "Report-only check that a block file exports a decorate function.", "enabled": true, "mutating": false },
+  { "event": "on-pre-edit", "match": "**/*", "run": "node hooks/no-build-guard.js \"$FILE\"", "description": "Block edits that introduce a build step or a runtime node_modules dependency.", "enabled": true, "mutating": false },
+  { "event": "pre-commit", "match": "**/*", "run": "node hooks/lighthouse.js", "description": "Optional full Lighthouse audit before commit (heavy; disabled by default).", "enabled": false, "mutating": false }
+] }

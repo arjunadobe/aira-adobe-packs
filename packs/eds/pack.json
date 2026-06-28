@@ -1,0 +1,9 @@
+{
+  "id": "eds",
+  "name": "Adobe Edge Delivery Services",
+  "version": "0.1.0",
+  "description": "Blocks, performance budgets, and Core Web Vitals for Edge Delivery Services.",
+  "trigger": "eds",
+  "alwaysOn": false,
+  "compat": { "node": ">=20" }
+}
