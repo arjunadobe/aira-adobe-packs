@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "alwaysOn": [
+    "base",
+    "core"
+  ],
+  "byTrigger": {
+    "adjacent-uxp": "adjacent-uxp",
+    "aem": "aem",
+    "app-builder": "app-builder",
+    "commerce": "commerce",
+    "eds": "eds",
+    "experience-cloud": "experience-cloud"
+  }
+}

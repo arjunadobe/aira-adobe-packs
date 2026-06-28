@@ -1,0 +1,1439 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-06-28T17:59:21.728Z",
+  "catalogVersion": "0.1.0",
+  "sources": [
+    {
+      "id": "adjacent-uxp",
+      "label": "Adobe UXP Plugins",
+      "trigger": "adjacent-uxp",
+      "alwaysOn": false
+    },
+    {
+      "id": "aem",
+      "label": "Adobe Experience Manager",
+      "trigger": "aem",
+      "alwaysOn": false
+    },
+    {
+      "id": "app-builder",
+      "label": "Adobe App Builder",
+      "trigger": "app-builder",
+      "alwaysOn": false
+    },
+    {
+      "id": "base",
+      "label": "Adobe Foundations",
+      "trigger": null,
+      "alwaysOn": true
+    },
+    {
+      "id": "commerce",
+      "label": "Adobe Commerce",
+      "trigger": "commerce",
+      "alwaysOn": false
+    },
+    {
+      "id": "core",
+      "label": "Core Engineering and Security",
+      "trigger": null,
+      "alwaysOn": true
+    },
+    {
+      "id": "eds",
+      "label": "Adobe Edge Delivery Services",
+      "trigger": "eds",
+      "alwaysOn": false
+    },
+    {
+      "id": "experience-cloud",
+      "label": "Adobe Experience Platform",
+      "trigger": "experience-cloud",
+      "alwaysOn": false
+    }
+  ],
+  "items": [
+    {
+      "id": "adjacent-uxp:manifest-conventions",
+      "kind": "rule",
+      "source": "adjacent-uxp",
+      "name": "Manifest Conventions",
+      "description": "Keep the plugin manifest valid and request least-privilege permissions.",
+      "tags": [
+        "uxp",
+        "plugins",
+        "manifest"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/adjacent-uxp/rules/manifest-conventions.md",
+      "sha256": "8f1c98b48460a5bd58edd31a48aaa4be0f2afa8b3f359b09654f340f078299d6"
+    },
+    {
+      "id": "adjacent-uxp:sandbox-limits",
+      "kind": "rule",
+      "source": "adjacent-uxp",
+      "name": "Sandbox Limits",
+      "description": "Respect the UXP sandbox; avoid disallowed APIs.",
+      "tags": [
+        "uxp",
+        "plugins",
+        "security"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/adjacent-uxp/rules/sandbox-limits.md",
+      "sha256": "5f0be8953edb250a82ed7d03b67d6a22aff608cd32de4ccdbc1e73f3166337cf"
+    },
+    {
+      "id": "adjacent-uxp:spectrum-ui",
+      "kind": "rule",
+      "source": "adjacent-uxp",
+      "name": "Spectrum UI",
+      "description": "Build UI with the Spectrum design system components.",
+      "tags": [
+        "uxp",
+        "plugins",
+        "ui"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/adjacent-uxp/rules/spectrum-ui.md",
+      "sha256": "a2c33d54bbcdb9c358fb260c40cf4cd51b9edded1152e6cd7ec2c8f9d7c0b00c"
+    },
+    {
+      "id": "adjacent-uxp:uxp-api-limits",
+      "kind": "rule",
+      "source": "adjacent-uxp",
+      "name": "UXP API Limits",
+      "description": "Use UXP storage APIs; do not assume Node fs or unrestricted filesystem access.",
+      "tags": [
+        "uxp",
+        "plugins",
+        "storage"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/adjacent-uxp/rules/uxp-api-limits.md",
+      "sha256": "25317ae0243c345fdd3c321a071d85c18761ed5b000fb1a4bce00d35f2c27e73"
+    },
+    {
+      "id": "aem:clientlib-categories",
+      "kind": "rule",
+      "source": "aem",
+      "name": "Clientlib Categories",
+      "description": "Organize client libraries by category with correct dependencies.",
+      "tags": [
+        "aem",
+        "performance",
+        "clientlibs"
+      ],
+      "topicTags": [
+        "performance"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/aem/rules/clientlib-categories.md",
+      "sha256": "35c5b8c496f9dae4c5c4518534e4a334b67df74eb77235d85b2c8d8c9f2d5f71"
+    },
+    {
+      "id": "aem:core-components",
+      "kind": "rule",
+      "source": "aem",
+      "name": "Core Components",
+      "description": "Build on and extend Core Components rather than reinventing them.",
+      "tags": [
+        "aem",
+        "components",
+        "reuse"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/aem/rules/core-components.md",
+      "sha256": "4e485cb9ddd74386dfdef1f30db065dce372ec0982c9bc71b5e36bce1444a576"
+    },
+    {
+      "id": "aem:dispatcher-caching",
+      "kind": "rule",
+      "source": "aem",
+      "name": "Dispatcher Caching",
+      "description": "Design for dispatcher caching; respect cache rules and invalidation.",
+      "tags": [
+        "aem",
+        "performance",
+        "caching"
+      ],
+      "topicTags": [
+        "performance"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/aem/rules/dispatcher-caching.md",
+      "sha256": "98eca57e96b7eff9800e7d0b7097c79f336e8346f65950bcdfd5d90f2f9a3d94"
+    },
+    {
+      "id": "aem:htl-not-jsp",
+      "kind": "rule",
+      "source": "aem",
+      "name": "HTL Not JSP",
+      "description": "Author components in HTL, not JSP.",
+      "tags": [
+        "aem",
+        "components",
+        "templates"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/aem/rules/htl-not-jsp.md",
+      "sha256": "4dbf59e6ad40759f0fceb406e81977f611de7943cb95f18b71c2a288d28c56af"
+    },
+    {
+      "id": "aem:sling-models",
+      "kind": "rule",
+      "source": "aem",
+      "name": "Sling Models",
+      "description": "Back components with Sling Models; keep business logic out of markup.",
+      "tags": [
+        "aem",
+        "components",
+        "architecture"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/aem/rules/sling-models.md",
+      "sha256": "d635fe3c4f6bb549d602452387505777fa86471347abf39a106066d2d7ec44ab"
+    },
+    {
+      "id": "app-builder:action-manifest",
+      "kind": "rule",
+      "source": "app-builder",
+      "name": "Action Manifest",
+      "description": "Follow action and app manifest conventions; declare inputs and annotations explicitly.",
+      "tags": [
+        "app-builder",
+        "manifest",
+        "conventions"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/app-builder/rules/action-manifest.md",
+      "sha256": "c6584b90be4cecb614be04bd183f7daab644877a94b9bfafc0f7d026ad861d48"
+    },
+    {
+      "id": "app-builder:mesh-schema",
+      "kind": "rule",
+      "source": "app-builder",
+      "name": "Mesh Schema",
+      "description": "Keep API Mesh sources and the mesh schema valid and minimal.",
+      "tags": [
+        "app-builder",
+        "api-mesh",
+        "schema"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/app-builder/rules/mesh-schema.md",
+      "sha256": "580a2c38b91d70fee2e7204019136d657d988c6231f0ddf26313efe8bff92d85"
+    },
+    {
+      "id": "app-builder:secrets-via-env",
+      "kind": "rule",
+      "source": "app-builder",
+      "name": "Secrets Via Env",
+      "description": "Read secrets from environment, never hardcode them in actions.",
+      "tags": [
+        "app-builder",
+        "security",
+        "secrets"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/app-builder/rules/secrets-via-env.md",
+      "sha256": "e63270f963758af387562c8313ab364554b11a8fb8454bc06238f0853645cede"
+    },
+    {
+      "id": "app-builder:stateless-actions",
+      "kind": "rule",
+      "source": "app-builder",
+      "name": "Stateless Actions",
+      "description": "Runtime actions are stateless; persist via the State and Files SDK, not local disk.",
+      "tags": [
+        "app-builder",
+        "runtime",
+        "architecture"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/app-builder/rules/stateless-actions.md",
+      "sha256": "95aaed68d25f78f6bd62a1b07d03c295fdaba747f4ea66ffac4d2e5e33198a55"
+    },
+    {
+      "id": "base:adobe-nominative-use",
+      "kind": "rule",
+      "source": "base",
+      "name": "Adobe Nominative Use",
+      "description": "Refer to Adobe products by name nominatively; never imply affiliation or endorsement.",
+      "tags": [
+        "branding",
+        "legal"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/base/rules/adobe-nominative-use.md",
+      "sha256": "bacb8822c9f77d1b46eddf60052c4181955b2d46dfdbc09cfe48107e5ae0ba9d"
+    },
+    {
+      "id": "base:ims-oauth-conventions",
+      "kind": "rule",
+      "source": "base",
+      "name": "IMS OAuth Conventions",
+      "description": "Use Adobe IMS / OAuth token flows correctly; never embed client secrets in shipped code.",
+      "tags": [
+        "security",
+        "auth",
+        "ims"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/base/rules/ims-oauth-conventions.md",
+      "sha256": "931d248573e8e203c50ba4527e83ec379db63e902bd85234902ff2b9f581c6cc"
+    },
+    {
+      "id": "base:secrets-handling",
+      "kind": "rule",
+      "source": "base",
+      "name": "Secrets Handling",
+      "description": "Keep API keys and credentials out of source; use environment variables or a secret store.",
+      "tags": [
+        "security",
+        "secrets"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/base/rules/secrets-handling.md",
+      "sha256": "0375c254dfd2dc1ed0a727f2d31a363412ba528a17ac5d2a50b31a11cf004943"
+    },
+    {
+      "id": "base:telemetry-restraint",
+      "kind": "rule",
+      "source": "base",
+      "name": "Telemetry Restraint",
+      "description": "Do not add outbound telemetry or analytics without explicit configuration and consent.",
+      "tags": [
+        "privacy",
+        "telemetry",
+        "data"
+      ],
+      "topicTags": [
+        "data"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/base/rules/telemetry-restraint.md",
+      "sha256": "82072d63349cef82e0c30200e3c6dc65fb4bad12a12d6a4005f289419ff91299"
+    },
+    {
+      "id": "commerce:declarative-schema",
+      "kind": "rule",
+      "source": "commerce",
+      "name": "Declarative Schema",
+      "description": "Define database structure via declarative schema and data patches, not ad-hoc SQL.",
+      "tags": [
+        "commerce",
+        "database",
+        "schema"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/commerce/rules/declarative-schema.md",
+      "sha256": "9b3314e4f8b92a16b4d3c1f69a5b7c770f6c5df4ff72f514c7fca112111f65b9"
+    },
+    {
+      "id": "commerce:no-core-edits",
+      "kind": "rule",
+      "source": "commerce",
+      "name": "No Core Edits",
+      "description": "Never modify core or vendor code; extend via plugins, preferences, and dependency injection.",
+      "tags": [
+        "commerce",
+        "architecture"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/commerce/rules/no-core-edits.md",
+      "sha256": "4066162ae5c2ac980222ed865889cca7da8d12a49655698b79ea4348d36fae48"
+    },
+    {
+      "id": "commerce:no-raw-sql",
+      "kind": "rule",
+      "source": "commerce",
+      "name": "No Raw SQL",
+      "description": "No raw SQL string concatenation; use the framework's data layer.",
+      "tags": [
+        "commerce",
+        "security",
+        "database"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/commerce/rules/no-raw-sql.md",
+      "sha256": "4434183631e2e686472228b24b877f24641828e1a20abdbc007c767789e2ab64"
+    },
+    {
+      "id": "commerce:output-escaping",
+      "kind": "rule",
+      "source": "commerce",
+      "name": "Output Escaping",
+      "description": "Escape all output in templates to prevent injection.",
+      "tags": [
+        "commerce",
+        "security",
+        "templates"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/commerce/rules/output-escaping.md",
+      "sha256": "d7324bdd285df62d67ae428b652874c41299eb6cb2b8f2ec74691176c043f327"
+    },
+    {
+      "id": "commerce:service-contracts",
+      "kind": "rule",
+      "source": "commerce",
+      "name": "Service Contracts",
+      "description": "Depend on service contracts and APIs, not concrete classes.",
+      "tags": [
+        "commerce",
+        "architecture",
+        "api"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/commerce/rules/service-contracts.md",
+      "sha256": "f57bbcffd02982e518b245a459b536bd366691e12cd2881e888a6b272077f2b1"
+    },
+    {
+      "id": "core:auth-checks",
+      "kind": "rule",
+      "source": "core",
+      "name": "Enforce Authentication and Authorization",
+      "description": "Authenticate and authorize every protected path; deny by default and grant least privilege.",
+      "tags": [
+        "security",
+        "authentication",
+        "authorization",
+        "access-control"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": false,
+      "path": "packs/core/rules/auth-checks.md",
+      "sha256": "741bab3a975547a0877f1e501b19adf891a977c44d83ef1d9d54eb99de0b88de"
+    },
+    {
+      "id": "core:code-reviewer",
+      "kind": "subagent",
+      "source": "core",
+      "name": "Core Code Reviewer",
+      "description": "Read-only general quality review against the core engineering rules.",
+      "tags": [
+        "engineering",
+        "review",
+        "quality"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "manual"
+      },
+      "path": "packs/core/agents/core-code-reviewer.md",
+      "sha256": "ccb4f0c3a350777a55d62b3eb565d62be86d48003c95d1e89740a3de41ffa0f6"
+    },
+    {
+      "id": "core:commit-hygiene",
+      "kind": "rule",
+      "source": "core",
+      "name": "Commit Hygiene",
+      "description": "Make clear, scoped commits that each capture one logical change, and never commit secrets.",
+      "tags": [
+        "engineering",
+        "version-control",
+        "workflow"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/core/rules/commit-hygiene.md",
+      "sha256": "87c114f37238ed2f05a5215f8f3f6feb9eaf07be80dc5be711e1b47e9c3bfd87"
+    },
+    {
+      "id": "core:crypto-hygiene",
+      "kind": "rule",
+      "source": "core",
+      "name": "Cryptographic Hygiene",
+      "description": "Use vetted crypto libraries and strong password hashing; never roll your own; encrypt data in transit.",
+      "tags": [
+        "security",
+        "cryptography",
+        "hashing",
+        "tls"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": false,
+      "path": "packs/core/rules/crypto-hygiene.md",
+      "sha256": "b65bd800e2c16cfa1dd87f1cae267e954da4c6d67ee794bd3918816cb1bc9218"
+    },
+    {
+      "id": "core:dependency-audit",
+      "kind": "skill",
+      "source": "core",
+      "name": "Dependency Audit",
+      "description": "Detect the project ecosystem and run its dependency audit tool, summarizing critical and high findings.",
+      "tags": [
+        "security",
+        "dependencies",
+        "audit"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "path": "packs/core/skills/dependency-audit/SKILL.md",
+      "sha256": "5e717d45e145e3fbe688cc94ea70d3c6adfb0cd5c9e155f29b39b8248e2a277f"
+    },
+    {
+      "id": "core:dependency-audit",
+      "kind": "command",
+      "source": "core",
+      "name": "Dependency Audit",
+      "description": "Detect the ecosystem and run its dependency audit tool, summarizing critical and high findings.",
+      "tags": [
+        "security",
+        "dependencies"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "path": "packs/core/commands/dependency-audit.md",
+      "sha256": "e8b97975ec40b132ddf58f9654c21e3ce4ebd3ebee74cb9928ba73ff7dbfe2ca"
+    },
+    {
+      "id": "core:dependency-safety",
+      "kind": "rule",
+      "source": "core",
+      "name": "Dependency Safety",
+      "description": "Avoid dependencies with known critical vulnerabilities; pin versions and prefer maintained packages.",
+      "tags": [
+        "security",
+        "dependencies",
+        "supply-chain"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/core/rules/dependency-safety.md",
+      "sha256": "1fd926fb4e9ded82f62fe40bb4bf79972d75cbf159c3b0ae1ecad2a702ff4dfe"
+    },
+    {
+      "id": "core:dry-no-dead-code",
+      "kind": "rule",
+      "source": "core",
+      "name": "No Duplication or Dead Code",
+      "description": "Avoid copy-paste duplication and remove unreachable or unused code.",
+      "tags": [
+        "engineering",
+        "maintainability",
+        "cleanup"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/core/rules/dry-no-dead-code.md",
+      "sha256": "634b60ee09bb0d532b7ae196b455e9548c81ff69b7cbfadbd3b474511c13d4b1"
+    },
+    {
+      "id": "core:error-handling",
+      "kind": "rule",
+      "source": "core",
+      "name": "Handle Errors Deliberately",
+      "description": "Handle or propagate errors with context, never swallow them silently, and always release resources.",
+      "tags": [
+        "engineering",
+        "error-handling",
+        "reliability"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/core/rules/error-handling.md",
+      "sha256": "be362be4afd13896bf094b9b4bb2d73d5d059427f2d55173bfd3e573b27a0fad"
+    },
+    {
+      "id": "core:generate-tests",
+      "kind": "skill",
+      "source": "core",
+      "name": "Generate Tests",
+      "description": "Detect the test framework from the ecosystem and scaffold happy-path plus edge and error tests for selected code.",
+      "tags": [
+        "testing",
+        "scaffolding",
+        "quality"
+      ],
+      "topicTags": [
+        "testing"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "path": "packs/core/skills/generate-tests/SKILL.md",
+      "sha256": "d4c09cab7d216ae3230d07446f0808470beeb580e959764ee2cfe9821cc67a36"
+    },
+    {
+      "id": "core:input-validation",
+      "kind": "rule",
+      "source": "core",
+      "name": "Validate All External Input",
+      "description": "Validate and sanitize every piece of external input at the trust boundary using allow-lists rather than deny-lists.",
+      "tags": [
+        "security",
+        "validation",
+        "input"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": false,
+      "path": "packs/core/rules/input-validation.md",
+      "sha256": "7ccc5f5860dd03e7f6ab92bbe416ef7905f9589b4981abfed019fbfb1e3422ff"
+    },
+    {
+      "id": "core:naming-readability",
+      "kind": "rule",
+      "source": "core",
+      "name": "Intention-Revealing Names",
+      "description": "Use names that reveal intent; let comments explain why, not what.",
+      "tags": [
+        "engineering",
+        "readability",
+        "naming"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/core/rules/naming-readability.md",
+      "sha256": "bf1d468248242550ff70e637882d8d5682dd66fd294d5c6eb0c9d767db160ef6"
+    },
+    {
+      "id": "core:no-debug-artifacts",
+      "kind": "rule",
+      "source": "core",
+      "name": "No Debug Artifacts",
+      "description": "Remove leftover debug prints, breakpoints, and commented-out blocks before committing.",
+      "tags": [
+        "engineering",
+        "hygiene",
+        "cleanup"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/core/rules/no-debug-artifacts.md",
+      "sha256": "4e44f25bcb7ae253e4b65a2e6cfe78b601bdca6f749adae9280ddae57b90aebf"
+    },
+    {
+      "id": "core:no-dynamic-eval",
+      "kind": "rule",
+      "source": "core",
+      "name": "No Dynamic Eval or Untrusted Deserialization",
+      "description": "Never execute dynamically constructed code or deserialize untrusted data into live objects.",
+      "tags": [
+        "security",
+        "eval",
+        "deserialization"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": false,
+      "path": "packs/core/rules/no-dynamic-eval.md",
+      "sha256": "a9c2dc40794aee99503aba45a2c1ee499188cbf00b43d542f79dfebc0296c467"
+    },
+    {
+      "id": "core:no-hardcoded-secrets",
+      "kind": "rule",
+      "source": "core",
+      "name": "No Hardcoded Secrets",
+      "description": "Never embed credentials, API keys, tokens, or connection strings in source; load them from environment variables or a secret manager.",
+      "tags": [
+        "security",
+        "secrets",
+        "configuration"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": false,
+      "path": "packs/core/rules/no-hardcoded-secrets.md",
+      "sha256": "5aa7ce1dee24d7183b6aab8d49b9d668ed324647f4ad782a76d717bf71ebb3f4"
+    },
+    {
+      "id": "core:no-secrets-in-logs",
+      "kind": "rule",
+      "source": "core",
+      "name": "No Secrets or PII in Logs",
+      "description": "Never write secrets, tokens, or personal data to logs; redact sensitive fields before emitting.",
+      "tags": [
+        "security",
+        "logging",
+        "privacy",
+        "pii"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": false,
+      "path": "packs/core/rules/no-secrets-in-logs.md",
+      "sha256": "3e4c22813c7243f919766c118c941eb8f3aff4f4a7d25decf6d430910e41f68e"
+    },
+    {
+      "id": "core:output-encoding",
+      "kind": "rule",
+      "source": "core",
+      "name": "Context-Aware Output Encoding",
+      "description": "Encode data for the exact sink it flows into (HTML, JS, SQL, shell, LDAP) to prevent injection.",
+      "tags": [
+        "security",
+        "encoding",
+        "injection"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": false,
+      "path": "packs/core/rules/output-encoding.md",
+      "sha256": "a21c760d7ba4f21e8e03d446f3f6a73199739de178dc3b5eae3248acdeb7f945"
+    },
+    {
+      "id": "core:parameterized-queries",
+      "kind": "rule",
+      "source": "core",
+      "name": "Parameterized Queries Only",
+      "description": "Use parameterized queries or prepared statements for all data access; never concatenate untrusted data into a query string.",
+      "tags": [
+        "security",
+        "sql",
+        "injection",
+        "database"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": false,
+      "path": "packs/core/rules/parameterized-queries.md",
+      "sha256": "7e095d93b1153ee41d6995faee05b407200b711bc19ca98068d781bf2fedbeab"
+    },
+    {
+      "id": "core:path-traversal-ssrf",
+      "kind": "rule",
+      "source": "core",
+      "name": "Guard Against Path Traversal and SSRF",
+      "description": "Canonicalize and allow-list file paths and outbound URLs to block traversal and server-side request forgery.",
+      "tags": [
+        "security",
+        "ssrf",
+        "path-traversal",
+        "files"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": false,
+      "path": "packs/core/rules/path-traversal-ssrf.md",
+      "sha256": "8cb6efc8bee7aa358570235bdceced424a8ed4ac01e7845073b57450994ab68b"
+    },
+    {
+      "id": "core:secret-scan",
+      "kind": "skill",
+      "source": "core",
+      "name": "Secret Scan",
+      "description": "Scan the working tree for hardcoded secrets and report file and line without exposing full values.",
+      "tags": [
+        "security",
+        "secrets",
+        "scanning"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "path": "packs/core/skills/secret-scan/SKILL.md",
+      "sha256": "63ec6054f2684e929631a52d0aac1eb9ccea7d991ac730c8bada4223296d54f5"
+    },
+    {
+      "id": "core:secret-scan",
+      "kind": "command",
+      "source": "core",
+      "name": "Secret Scan",
+      "description": "Scan the working tree for hardcoded secrets and report locations without exposing full values.",
+      "tags": [
+        "security",
+        "secrets"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "path": "packs/core/commands/secret-scan.md",
+      "sha256": "df270fabb991a849dc077bffe85f6d0e8db3a8f280fec2f9bc8901b4818d8dbb"
+    },
+    {
+      "id": "core:secure-defaults",
+      "kind": "rule",
+      "source": "core",
+      "name": "Secure Defaults",
+      "description": "Fail closed and ship production without debug endpoints or verbose error disclosure.",
+      "tags": [
+        "security",
+        "configuration",
+        "hardening"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": false,
+      "path": "packs/core/rules/secure-defaults.md",
+      "sha256": "b61ecb0909e0448b64aedb78fe5dc6ad770ca3542e7098706918c4c8b432980c"
+    },
+    {
+      "id": "core:security-auditor",
+      "kind": "subagent",
+      "source": "core",
+      "name": "Core Security Auditor",
+      "description": "Read-only deep security pass against the core security rules, producing severity-ranked findings with file:line and remediation.",
+      "tags": [
+        "security",
+        "audit",
+        "review"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "path": "packs/core/agents/core-security-auditor.md",
+      "sha256": "e621050272e8d39262091a4a72af96f7be53dcbef29ece0d1d095c0282800156"
+    },
+    {
+      "id": "core:security-review",
+      "kind": "skill",
+      "source": "core",
+      "name": "Security Review",
+      "description": "Deep, severity-ranked security review of selected code against the core security rules.",
+      "tags": [
+        "security",
+        "review",
+        "audit"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "path": "packs/core/skills/security-review/SKILL.md",
+      "sha256": "1f419fb39bfd41f0fd0d8da1ef5adb6e0a3b38496d6923997120bb276b042495"
+    },
+    {
+      "id": "core:security-review",
+      "kind": "command",
+      "source": "core",
+      "name": "Security Review",
+      "description": "Run a deep, severity-ranked security review of the current code against the core security rules.",
+      "tags": [
+        "security",
+        "review"
+      ],
+      "topicTags": [
+        "security"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "path": "packs/core/commands/security-review.md",
+      "sha256": "f98e9286ff2e237336407539e6eae552f95cd0ae2234b75a574baa9bdffa546f"
+    },
+    {
+      "id": "core:single-responsibility",
+      "kind": "rule",
+      "source": "core",
+      "name": "Single Responsibility",
+      "description": "Keep units small and focused on one responsibility, with reasonable size ceilings.",
+      "tags": [
+        "engineering",
+        "design",
+        "maintainability"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/core/rules/single-responsibility.md",
+      "sha256": "cb3c89532c49f77fe427210c5be581bd461a0b895025a91c8c8b5f94304b27a7"
+    },
+    {
+      "id": "core:tests-required",
+      "kind": "rule",
+      "source": "core",
+      "name": "Ship Logic With Tests",
+      "description": "New logic ships with tests covering the happy path and at least one edge or error case.",
+      "tags": [
+        "engineering",
+        "testing",
+        "quality"
+      ],
+      "topicTags": [
+        "testing"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/core/rules/tests-required.md",
+      "sha256": "f5ea59839d6c8642d640a959f7ddc538035277671d7dce08ec51b07b031e68c7"
+    },
+    {
+      "id": "eds:a11y-reviewer",
+      "kind": "subagent",
+      "source": "eds",
+      "name": "EDS Accessibility Reviewer",
+      "description": "Read-only accessibility reviewer that checks blocks against the semantic markup rule.",
+      "tags": [
+        "eds",
+        "accessibility",
+        "review",
+        "read-only"
+      ],
+      "topicTags": [
+        "a11y"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "overridable": true,
+      "path": "packs/eds/agents/eds-a11y-reviewer.md",
+      "sha256": "d197f0e82c90d29e68e8790d2564e9e66844c6838d018fb4060aad1c61a0ccc0"
+    },
+    {
+      "id": "eds:audit",
+      "kind": "command",
+      "source": "eds",
+      "name": "Performance Audit",
+      "description": "Run a performance audit and report rule-anchored fixes.",
+      "tags": [
+        "eds",
+        "performance",
+        "audit"
+      ],
+      "topicTags": [
+        "performance"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "overridable": true,
+      "path": "packs/eds/commands/audit.md",
+      "sha256": "664a8c697cc1ad15aefe7095bbf6bd6f9cbade2df289033ff6a265594f87c954"
+    },
+    {
+      "id": "eds:block-structure",
+      "kind": "rule",
+      "source": "eds",
+      "name": "Block Structure",
+      "description": "A block exports a default decorate function that reads its own DOM rows with no global side effects.",
+      "tags": [
+        "eds",
+        "blocks",
+        "architecture"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/eds/rules/block-structure.md",
+      "sha256": "1aba66316f0e5e2c841d9b8c9549d94af477ae2b33806e23eae5ecb9ecd24d28"
+    },
+    {
+      "id": "eds:create-block",
+      "kind": "skill",
+      "source": "eds",
+      "name": "Create Block",
+      "description": "Scaffold a new Edge Delivery Services block with a decorate skeleton and stylesheet.",
+      "tags": [
+        "eds",
+        "blocks",
+        "scaffold"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "manual"
+      },
+      "overridable": true,
+      "path": "packs/eds/skills/create-block/SKILL.md",
+      "sha256": "53231644e93ec688242df035684db4fbeb69e3f388e9e4af812de291538ede5a"
+    },
+    {
+      "id": "eds:create-block",
+      "kind": "command",
+      "source": "eds",
+      "name": "Create Block",
+      "description": "Scaffold a new Edge Delivery Services block.",
+      "tags": [
+        "eds",
+        "blocks",
+        "scaffold"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "manual"
+      },
+      "overridable": true,
+      "path": "packs/eds/commands/create-block.md",
+      "sha256": "1b532bf1121206c6f018ba286f4f52851cfc934162a9f9ebdd1e554bee688835"
+    },
+    {
+      "id": "eds:create-section",
+      "kind": "skill",
+      "source": "eds",
+      "name": "Create Section",
+      "description": "Create section metadata and section styling to group and style blocks.",
+      "tags": [
+        "eds",
+        "sections",
+        "authoring"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "manual"
+      },
+      "overridable": true,
+      "path": "packs/eds/skills/create-section/SKILL.md",
+      "sha256": "977f46454609b101e69722754c7552c316802c45bc1fa5958bec81d6857cbf60"
+    },
+    {
+      "id": "eds:doc-to-block",
+      "kind": "skill",
+      "source": "eds",
+      "name": "Document Table to Block",
+      "description": "Translate an authored document table into a block's decorate logic.",
+      "tags": [
+        "eds",
+        "blocks",
+        "authoring"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "manual"
+      },
+      "overridable": true,
+      "path": "packs/eds/skills/doc-to-block/SKILL.md",
+      "sha256": "cdc05ac686777cb83f2ff80f5f0f9fc258773d6f9e79a9fa52a033ee821c25c0"
+    },
+    {
+      "id": "eds:doc-to-block",
+      "kind": "command",
+      "source": "eds",
+      "name": "Document Table to Block",
+      "description": "Translate an authored document table into block decorate logic.",
+      "tags": [
+        "eds",
+        "blocks",
+        "authoring"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "manual"
+      },
+      "overridable": true,
+      "path": "packs/eds/commands/doc-to-block.md",
+      "sha256": "1697322d1fa01ba16b40ca12cf17f2263bb3901b0e31e070b3343aac102ca514"
+    },
+    {
+      "id": "eds:images",
+      "kind": "rule",
+      "source": "eds",
+      "name": "Optimized Responsive Images",
+      "description": "Serve responsive picture markup with explicit dimensions to avoid layout shift.",
+      "tags": [
+        "eds",
+        "performance",
+        "images"
+      ],
+      "topicTags": [
+        "performance"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/eds/rules/images.md",
+      "sha256": "4b9b1f66a22460723cb5b354a3bc27e08ae1ddb377642937f964185982a75810"
+    },
+    {
+      "id": "eds:lean-deps",
+      "kind": "rule",
+      "source": "eds",
+      "name": "Lean Dependencies",
+      "description": "Avoid heavy libraries, prefer platform APIs, and keep per-block JavaScript small.",
+      "tags": [
+        "eds",
+        "performance",
+        "dependencies"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/eds/rules/lean-deps.md",
+      "sha256": "d4cb901e06d2dd9dd1210f920a6d2476a35aa79eb7982b3c7dc7b1712a2756a7"
+    },
+    {
+      "id": "eds:lighthouse-audit",
+      "kind": "skill",
+      "source": "eds",
+      "name": "Lighthouse Audit",
+      "description": "Run a performance audit, parse the results, and propose fixes mapped to the performance budget.",
+      "tags": [
+        "eds",
+        "performance",
+        "audit"
+      ],
+      "topicTags": [
+        "performance"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "overridable": true,
+      "path": "packs/eds/skills/lighthouse-audit/SKILL.md",
+      "sha256": "fb518b0f801164e1ef4a51ab785ec6bebd62abd9952f78a173e2e316d1d59143"
+    },
+    {
+      "id": "eds:no-build-step",
+      "kind": "rule",
+      "source": "eds",
+      "name": "No Build Step",
+      "description": "Ship vanilla JS and CSS with no bundler, framework, or runtime node_modules.",
+      "tags": [
+        "eds",
+        "architecture",
+        "no-build"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/eds/rules/no-build-step.md",
+      "sha256": "ece45a5745f81e17ef7ee08ea2b4a038e7e4f73c8dfdf52f0226c2e9429b428f"
+    },
+    {
+      "id": "eds:performance-auditor",
+      "kind": "subagent",
+      "source": "eds",
+      "name": "EDS Performance Auditor",
+      "description": "Read-only Core Web Vitals auditor whose findings map to the performance, images, and dependency rules.",
+      "tags": [
+        "eds",
+        "performance",
+        "audit",
+        "read-only"
+      ],
+      "topicTags": [
+        "performance"
+      ],
+      "activation": {
+        "mode": "manual"
+      },
+      "overridable": true,
+      "path": "packs/eds/agents/eds-performance-auditor.md",
+      "sha256": "abdfbda40b5ed4fc03e24c46e35a90120652b7f02e3620ac58c6be7934d5c99d"
+    },
+    {
+      "id": "eds:performance-budget",
+      "kind": "rule",
+      "source": "eds",
+      "name": "Performance Budget",
+      "description": "Keep Core Web Vitals green and protect the Lighthouse-100 budget in every block.",
+      "tags": [
+        "eds",
+        "performance",
+        "blocks"
+      ],
+      "topicTags": [
+        "performance"
+      ],
+      "activation": {
+        "mode": "pathGlob",
+        "pathPattern": "blocks/**"
+      },
+      "overridable": true,
+      "path": "packs/eds/rules/performance-budget.md",
+      "sha256": "66ead2490ebcbe9c5accab09e4a7be93a42e5feb0a2303f15b284d2809ebb6c5"
+    },
+    {
+      "id": "eds:semantic-markup",
+      "kind": "rule",
+      "source": "eds",
+      "name": "Semantic Markup",
+      "description": "Use semantic HTML, alt text, correct heading order, and real interactive elements.",
+      "tags": [
+        "eds",
+        "accessibility",
+        "html"
+      ],
+      "topicTags": [
+        "a11y"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/eds/rules/semantic-markup.md",
+      "sha256": "97317a7a4dcbaaa36261c6a32d606a40d3163c74ea0a8291347371d0e82c269b"
+    },
+    {
+      "id": "eds:seo-reviewer",
+      "kind": "subagent",
+      "source": "eds",
+      "name": "EDS SEO Reviewer",
+      "description": "Read-only reviewer of headings, metadata, and semantic structure for search visibility.",
+      "tags": [
+        "eds",
+        "seo",
+        "review",
+        "read-only"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "manual"
+      },
+      "overridable": true,
+      "path": "packs/eds/agents/eds-seo-reviewer.md",
+      "sha256": "72699d34e2c1779d08f7d5b438aed7661c690189bd50641cf6aacd2971700ec7"
+    },
+    {
+      "id": "experience-cloud:consent-and-pii",
+      "kind": "rule",
+      "source": "experience-cloud",
+      "name": "Consent And PII",
+      "description": "Respect consent; never place unmanaged PII in XDM; namespace and minimize.",
+      "tags": [
+        "experience-platform",
+        "privacy",
+        "data"
+      ],
+      "topicTags": [
+        "data"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/experience-cloud/rules/consent-and-pii.md",
+      "sha256": "b4331d8958bd34295eef050f115c605cdddef20a43ddf7f58d1d7d68c2d9c075"
+    },
+    {
+      "id": "experience-cloud:identity-namespaces",
+      "kind": "rule",
+      "source": "experience-cloud",
+      "name": "Identity Namespaces",
+      "description": "Use correct identity namespaces; keep identities consistent.",
+      "tags": [
+        "experience-platform",
+        "identity",
+        "data"
+      ],
+      "topicTags": [
+        "data"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/experience-cloud/rules/identity-namespaces.md",
+      "sha256": "f4b4d03e3968b50d03752fa0df5cd5b3c8c04960a1deb11e1daa3c93dc848d4c"
+    },
+    {
+      "id": "experience-cloud:web-sdk-usage",
+      "kind": "rule",
+      "source": "experience-cloud",
+      "name": "Web SDK Usage",
+      "description": "Use the Web SDK correctly for data collection and personalization.",
+      "tags": [
+        "experience-platform",
+        "web-sdk"
+      ],
+      "topicTags": [],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/experience-cloud/rules/web-sdk-usage.md",
+      "sha256": "9a18d0e03a66580c5b0e185a7f5cbdc73e0c256f19e7f4703bef1a4ba53de847"
+    },
+    {
+      "id": "experience-cloud:xdm-field-group-reuse",
+      "kind": "rule",
+      "source": "experience-cloud",
+      "name": "XDM Field Group Reuse",
+      "description": "Reuse standard XDM field groups; avoid bespoke duplicates.",
+      "tags": [
+        "experience-platform",
+        "xdm",
+        "data"
+      ],
+      "topicTags": [
+        "data"
+      ],
+      "activation": {
+        "mode": "always"
+      },
+      "overridable": true,
+      "path": "packs/experience-cloud/rules/xdm-field-group-reuse.md",
+      "sha256": "9f1e7ad33f8a5dcac2d5e3664e769d625ba61460e3a311ec4005f8ec7d750a09"
+    }
+  ]
+}
