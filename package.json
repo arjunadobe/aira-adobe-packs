@@ -1,0 +1,14 @@
+{
+  "name": "aira-adobe-packs",
+  "version": "0.1.0",
+  "description": "A vendor-neutral catalog of rules, skills, subagents, commands, and hooks for Adobe development.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build-catalog.mjs",
+    "test": "node shared/test-harness/run.mjs"
+  }
+}
