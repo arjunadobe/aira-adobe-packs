@@ -1,0 +1,4 @@
+{ "hooks": [
+  { "event": "on-pre-edit", "match": "**/*", "run": "node hooks/secret-guard.js \"$FILE\"", "description": "Block edits that introduce a hardcoded secret.", "enabled": true, "mutating": false },
+  { "event": "on-file-save", "match": "**/*", "run": "node hooks/lint-report.js \"$FILE\"", "description": "Best-effort report-only lint of the saved file.", "enabled": true, "mutating": false }
+] }

@@ -1,0 +1,8 @@
+{
+  "id": "core",
+  "name": "Core Engineering and Security",
+  "version": "0.1.0",
+  "description": "Security baseline and general engineering practice applied to every project.",
+  "alwaysOn": true,
+  "compat": { "node": ">=20" }
+}
